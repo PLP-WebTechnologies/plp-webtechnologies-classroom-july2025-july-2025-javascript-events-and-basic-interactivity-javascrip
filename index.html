@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Luxe Tints & Auto Solutions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Luxe Tints & Auto Solutions</h1>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#booking">Book Service</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <button id="toggleServices">Show/Hide Services</button>
+    <ul id="servicesList">
+      <li>Car Window Tinting</li>
+      <li>Headlight Tinting</li>
+      <li>Car Alarm Installation</li>
+      <li>GPS Tracker Installation</li>
+      <li>Car Audio System Setup</li>
+    </ul>
+  </section>
+
+  <!-- Interactive Feature: Cost Estimator -->
+  <section id="estimator">
+    <h2>Quick Cost Estimator</h2>
+    <p>Select a service to see estimated cost:</p>
+    <select id="serviceSelect">
+      <option value="">--Choose a Service--</option>
+      <option value="3000">Window Tinting</option>
+      <option value="1500">Headlight Tinting</option>
+      <option value="5000">Alarm Installation</option>
+      <option value="7000">GPS Tracker</option>
+      <option value="8000">Car Audio System</option>
+    </select>
+    <p id="estimateResult"></p>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h3 class="faq-question">How long does tinting take?</h3>
+      <p class="faq-answer hidden">Most tint jobs take 2–3 hours depending on the car size.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-question">Do you offer warranty?</h3>
+      <p class="faq-answer hidden">Yes, all services include a warranty for quality assurance.</p>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking">
+    <h2>Book a Service</h2>
+    <form id="bookingForm" novalidate>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name"><br><br>
+
+      <label for="phone">Phone Number:</label>
+      <input type="text" id="phone"><br><br>
+
+      <label for="service">Service:</label>
+      <select id="service">
+        <option value="">--Select--</option>
+        <option value="Tinting">Window Tinting</option>
+        <option value="Headlight">Headlight Tinting</option>
+        <option value="Alarm">Alarm Installation</option>
+        <option value="Tracker">GPS Tracker</option>
+        <option value="Audio">Car Audio System</option>
+      </select><br><br>
+
+      <label for="message">Additional Notes:</label><br>
+      <textarea id="message"></textarea><br><br>
+
+      <button type="submit">Submit Booking</button>
+    </form>
+    <p id="formFeedback"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
