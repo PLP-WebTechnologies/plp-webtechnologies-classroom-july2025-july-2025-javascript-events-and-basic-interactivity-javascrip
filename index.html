@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>My Interactive Web Page</h1>
+  <section>
+    <h2> Form</h2>
+    <form id="signup">
+      <label>Username:</label>
+      <input type="text" id="username"><br>
+      <small id="usernameError" class="error"></small><br>
+
+      <label>Email:</label>
+      <input type="text" id="email"><br>
+      <small id="emailError" class="error"></small><br>
+
+      <label>Password:</label>
+      <input type="password" id="password"><br>
+      <small id="passwordError" class="error"></small><br>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+  <section>
+    <h2>Background Color</h2>
+    <button id="colorBtn">alter the Color</button>
+  </section>
+  <section>
+    <h2>Live Text Preview</h2>
+    <input type="text" id="liveInput" placeholder="Type something...">
+    <p id="preview">preview of text...</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
