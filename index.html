@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Interactive Web Page</h1>
+
+  <!-- Part 1: Event Handling -->
+  <button id="messageBtn">Click Me!</button>
+  <p id="message" style="display:none;">Hello!</p>
+
+  <!-- Part 2: Interactive Elements -->
+  <section>
+    <h2>Counter</h2>
+    <button id="decrease">-</button>
+    <span id="counter">0</span>
+    <button id="increase">+</button>
+  </section>
+
+  <section>
+    <h2>Toggle Theme </h2>
+    <button id="toggleTheme">Switch Theme</button>
+  </section>
+
+  <!-- Part 3: Form Validation -->
+  <form id="signupForm">
+    <label>Name: <input type="text" id="name"></label><span id="nameError" class="error"></span><br>
+    <label>Email: <input type="email" id="email"></label><span id="emailError" class="error"></span><br>
+    <label>Password: <input type="password" id="password"></label><span id="passwordError" class="error"></span><br>
+    <button type="submit">Sign Up</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
