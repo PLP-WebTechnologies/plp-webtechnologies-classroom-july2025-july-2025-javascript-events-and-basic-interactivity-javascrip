@@ -1,0 +1,125 @@
+/* ===== General Styles ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: center; /* vertical centering */
+  min-height: 100vh;
+}
+
+/* ===== Section Styling ===== */
+section {
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* ===== Buttons ===== */
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: #fff;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+/* ===== FAQ ===== */
+.faq-question {
+  width: 100%;
+  text-align: left;
+  background-color: #007bff;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.faq-answer {
+  padding: 10px;
+  margin-top: 5px;
+  background-color: #fafafa;
+  border-left: 4px solid #007bff;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ===== Form ===== */
+form input {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 15px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #28a745;
+}
+
+form button:hover {
+  background-color: #218838;
+}
+
+/* ===== Color Picker ===== */
+#colorPicker {
+  height: 40px;
+  width: 60px;
+  border: 2px solid #007bff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9em;
+  background-color: #f1f1f1;
+  color: #333;
+}
+
+footer a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Dark Mode ===== */
+body.dark {
+  background-color: #222;
+  color: #eee;
+}
+
+body.dark section {
+  background-color: #333;
+  color: #eee;
+}
+
+body.dark button {
+  background-color: #555;
+}

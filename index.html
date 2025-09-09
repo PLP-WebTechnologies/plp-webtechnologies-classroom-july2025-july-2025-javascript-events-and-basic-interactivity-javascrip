@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 6 Assignment – Ethiopia Focus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌟 Week 6 Assignment – Ethiopia Interactive 🌟</h1>
+
+    <!-- Feature 1: Theme Toggle -->
+    <section>
+      <h2>🌓 Theme Toggle</h2>
+      <button id="toggleTheme">Switch to Dark Mode</button>
+    </section>
+
+    <!-- Feature 2: Counter -->
+    <section>
+      <h2>🔢 Ethiopian Heritage Counter</h2>
+      <p>Count: <span id="counterValue">0</span></p>
+      <button id="increaseBtn">Increase</button>
+      <button id="decreaseBtn">Decrease</button>
+      <button id="resetBtn">Reset</button>
+    </section>
+
+    <!-- Feature 3: FAQ -->
+    <section>
+      <h2>❓ Ethiopia FAQ</h2>
+      <div class="faq">
+        <button class="faq-question">What is the GERD project?</button>
+        <p class="faq-answer hidden">
+          The Grand Ethiopian Renaissance Dam (GERD) is a hydroelectric dam on the Blue Nile river aimed at providing electricity to Ethiopia and boosting regional development.
+        </p>
+      </div>
+      <div class="faq">
+        <button class="faq-question">When is Enkutatash (New Year) celebrated?</button>
+        <p class="faq-answer hidden">
+          Enkutatash, the Ethiopian New Year, is celebrated on Meskerem 1 (September 11 or 12 in the Gregorian calendar) and marks the end of the rainy season with traditional ceremonies and celebrations.
+        </p>
+      </div>
+    </section>
+
+    <!-- Feature 4: Custom Form Validation -->
+    <section>
+      <h2>📋 Ethiopian Quiz Registration</h2>
+      <form id="registerForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your full name" />
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" placeholder="example@mail.com" />
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Min 6 characters" />
+
+        <label for="confirmPassword">Confirm Password:</label>
+        <input type="password" id="confirmPassword" placeholder="Re-enter password" />
+
+        <button type="submit">Register</button>
+        <p id="formMessage"></p>
+      </form>
+    </section>
+
+    <!-- Feature 5: Background Color Changer -->
+    <section>
+      <h2>🎨 Background Color Changer</h2>
+      <p>Try Ethiopian flag colors or pick your own:</p>
+      <input type="color" id="colorPicker" value="#FFEB3B" />
+      <button id="applyColor">Apply Color</button>
+      <button id="resetColor">Reset Color</button>
+      <button id="flagColor">🇪🇹 Ethiopian Flag</button>
+    </section>
+
+    <!-- Feature 6: Key Event -->
+    <section>
+      <h2>⌨️ Key Press Event</h2>
+      <p>Type a famous Ethiopian city:</p>
+      <input type="text" id="keyInput" placeholder="Start typing..." />
+      <p id="keyOutput">You pressed: </p>
+    </section>
+  </div>
+
+  <footer>
+    Developed by <a href="https://derejemasresha.com" target="_blank">Dereje Masresha</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
