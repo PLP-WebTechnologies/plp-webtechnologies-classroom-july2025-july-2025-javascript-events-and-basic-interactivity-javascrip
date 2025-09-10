@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to the Interactive Page</h1>
+    <nav>
+      <a href="#form">Form</a>
+      <a href="#features">Features</a>
+    </nav>
+  </header>
+
+  <!-- Form Section -->
+  <section id="form">
+    <h2>Sign Up Form</h2>
+    <form id="signupForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name"><br>
+
+      <label for="email">Email:</label>
+      <input type="text" id="email" placeholder="Enter your email"><br>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Enter password"><br>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- Interactive Section -->
+  <section id="features">
+    <h2>Interactive Features</h2>
+
+    <!-- Feature 1: Counter -->
+    <div class="feature">
+      <h3>Click Counter</h3>
+      <button id="countBtn">Click Me</button>
+      <p>Clicks: <span id="counter">0</span></p>
+    </div>
+
+    <!-- Feature 2: Dark/Light Mode -->
+    <div class="feature">
+      <h3>Theme Toggle</h3>
+      <button id="themeBtn">Switch Theme</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
