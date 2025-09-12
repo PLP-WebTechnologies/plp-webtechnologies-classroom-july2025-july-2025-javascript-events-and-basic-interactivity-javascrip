@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Interactive JavaScript Demo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JavaScript Practice</h1>
+            <div class="toggle-container">
+                <span>Toggle Theme</span>
+                <button id="theme-toggle" title="Switch to dark mode"><i class="fas fa-moon"></i></button>
+            </div>
+        </header>
+
+        <section class="card">
+            <div class="section-title">
+                <i class="fas fa-gamepad"></i>
+                <h2>Click Game</h2>
+            </div>
+            <p>Click the buttons to change the counter value. The color will change dynamically.</p>
+            <div class="counter-container">
+                <button id="decrease-btn" class="counter-btn"><i class="fas fa-minus"></i></button>
+                <div class="counter-value zero" id="counter">0</div>
+                <button id="increase-btn" class="counter-btn"><i class="fas fa-plus"></i></button>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="section-title">
+                <i class="fas fa-question-circle"></i>
+                <h2>FAQ Section</h2>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is JavaScript?
+                    <span class="faq-indicator"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <p>JavaScript is a powerful programming language that enables interactive web pages. It is an essential part of web applications and is supported by all modern web browsers.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    What are event listeners?
+                    <span class="faq-indicator"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <p>Event listeners are functions that wait for a specific event to occur on a particular element, such as a click, hover, or keypress. They enable interactivity on web pages.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    What is DOM manipulation?
+                    <span class="faq-indicator"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="faq-answer">
+                    <p>DOM manipulation refers to changing the structure, style, or content of a web page using JavaScript. The DOM (Document Object Model) represents the page structure as a tree of objects that can be modified.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="section-title">
+                <i class="fas fa-folder"></i>
+                <h2>Tabbed Interface</h2>
+            </div>
+            <p>Click on different tabs to reveal their content:</p>
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="tab1">Introduction</button>
+                    <button class="tab-btn" data-tab="tab2">Features</button>
+                    <button class="tab-btn" data-tab="tab3">Tutorial</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="tab1">
+                        <h3>JavaScript Basics</h3>
+                        <p>JavaScript is the programming language of the web. You can use it to add interactivity, dynamic content, and logic to your web pages.</p>
+                    </div>
+                    <div class="tab-pane" id="tab2">
+                        <h3>Key Features</h3>
+                        <p>JavaScript supports event handling, DOM manipulation, asynchronous programming, and much more. It's versatile and runs on both client and server sides.</p>
+                    </div>
+                    <div class="tab-pane" id="tab3">
+                        <h3>Getting Started</h3>
+                        <p>To start with JavaScript, simply include it in your HTML file using the &lt;script&gt; tag or create external .js files for better organization.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="section-title">
+                <i class="fas fa-check-circle"></i>
+                <h2>Form Validation</h2>
+            </div>
+            <p>Please fill out the form below. All fields are required.</p>
+            <form id="validation-form" novalidate>
+                <div class="form-group">
+                    <label for="name"><i class="fas fa-user"></i> Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name">
+                    <div class="error-message" id="name-error">Please enter a valid name (letters only, 2-50 characters)</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address">
+                    <div class="error-message" id="email-error">Please enter a valid email address</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password"><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create a secure password" autocomplete="new-password">
+                    <div class="error-message" id="password-error">Password must be at least 8 characters with one uppercase, one lowercase, and one number</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message"><i class="fas fa-comment"></i> Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Enter your message (10-500 characters)"></textarea>
+                    <div class="error-message" id="message-error">Message must be between 10 and 500 characters</div>
+                </div>
+                
+                <button type="submit"><i class="fas fa-paper-plane"></i> Submit Form</button>
+                
+                <div class="success-message" id="success-message">
+                    <i class="fas fa-check-circle"></i> Form submitted successfully!
+                </div>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
