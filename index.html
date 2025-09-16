@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Web Pages with JavaScript</h1>
+        <p>Welcome! This page demonstrates various interactive features using JavaScript.</p>
+    </header>
+    
+    <main>
+        <section class="interactive-section">
+            <h2>Interactive Features</h2>
+            
+            <div class="feature-box">
+                <h3>Light/Dark Mode</h3>
+                <p>Click the button to switch between light and dark themes.</p>
+                <button id="theme-toggle">Toggle Theme</button>
+            </div>
+
+            <div class="feature-box">
+                <h3>Simple Counter</h3>
+                <p>Click the button to increase the count.</p>
+                <div class="counter-display">
+                    Count: <span id="counter-value">0</span>
+                </div>
+                <button id="counter-button">Increase Count</button>
+            </div>
+            
+            <div class="feature-box">
+                <h3>Collapsible FAQ</h3>
+                <div class="faq-item">
+                    <button class="faq-question">What is JavaScript?</button>
+                    <div class="faq-answer">
+                        <p>JavaScript is a programming language that makes web pages interactive.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What are event listeners?</button>
+                    <div class="faq-answer">
+                        <p>They are functions that wait for a specific user action (like a click) to occur before running code.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>User Registration Form</h2>
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                    <div class="error-message" id="name-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                    <div class="error-message" id="email-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password">
+                    <div class="error-message" id="password-error"></div>
+                </div>
+                <button type="submit">Submit</button>
+                <div id="form-success"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Interactive Web Page</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
