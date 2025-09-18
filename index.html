@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>JavaScript Event Handling & Interactivity</h1>
+    <button id="themeToggle">🌙 Toggle Dark Mode</button>
+  </header>
+
+  <main>
+    <!-- Counter Feature -->
+    <section>
+      <h2>🎮 Counter Game</h2>
+      <button id="incrementBtn">+ Increment</button>
+      <button id="decrementBtn">- Decrement</button>
+      <p>Current Count: <span id="counterValue">0</span></p>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <h2>❓ FAQ</h2>
+      <div class="faq-item">
+        <h3 class="faq-question">What is JavaScript?</h3>
+        <p class="faq-answer">JavaScript makes web pages dynamic and interactive.</p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">What is DOM?</h3>
+        <p class="faq-answer">DOM stands for Document Object Model – the tree structure of HTML.</p>
+      </div>
+    </section>
+
+    <!-- Form -->
+    <section>
+      <h2>📋 Sign Up Form</h2>
+      <form id="signupForm">
+        <label>
+          Name: <input type="text" id="name" required>
+          <span class="error" id="nameError"></span>
+        </label><br>
+
+        <label>
+          Email: <input type="text" id="email" required>
+          <span class="error" id="emailError"></span>
+        </label><br>
+
+        <label>
+          Password: <input type="password" id="password" required>
+          <span class="error" id="passwordError"></span>
+        </label><br>
+
+        <button type="submit">Register</button>
+        <p id="formSuccess" class="success"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
