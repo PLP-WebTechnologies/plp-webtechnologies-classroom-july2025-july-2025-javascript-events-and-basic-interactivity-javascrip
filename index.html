@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Interactive Web Page with JavaScript</h1>
+  </header>
+
+  <!-- Part 1: Event Handling -->
+  <section id="events">
+    <h2>Event Handling Demo</h2>
+    <button id="clickBtn">Click Me!</button>
+    <p id="clickOutput"></p>
+
+    <div id="hoverDiv" style="padding: 20px; background-color: lightgray; margin-top: 10px;">
+      Hover over me!
+    </div>
+    <p id="hoverOutput"></p>
+  </section>
+
+  <!-- Part 2: Interactive Features -->
+  <section id="interactive">
+    <h2>Interactive Features</h2>
+    
+    <!-- Light/Dark Mode Toggle -->
+    <button id="modeToggle">Toggle Light/Dark Mode</button>
+
+    <!-- Simple Counter -->
+    <div>
+      <p>Counter: <span id="counterValue">0</span></p>
+      <button id="incrementBtn">Increment</button>
+    </div>
+  </section>
+
+  <!-- Part 3: Form Validation -->
+  <section id="formSection">
+    <h2>Custom Form Validation</h2>
+    <form id="userForm">
+      <label for="username">Username:</label>
+      <input type="text" id="username"><br><br>
+
+      <label for="email">Email:</label>
+      <input type="text" id="email"><br><br>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password"><br><br>
+
+      <button type="submit">Submit</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
