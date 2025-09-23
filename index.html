@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Interactive Web Page</h1>
+
+    <!-- ====== Part 1: Event Handling ====== -->
+    <section>
+      <h2>Light/Dark Mode Toggle</h2>
+      <button id="toggleMode" class="toggle-btn">Toggle Dark Mode</button>
+    </section>
+
+    <!-- ====== Part 2: Interactive Elements ====== -->
+    <section>
+      <h2>Counter Example</h2>
+      <p class="counter-display" id="countDisplay">Count: 0</p>
+      <div class="button-group">
+        <button id="increaseBtn">Increase</button>
+        <button id="decreaseBtn">Decrease</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>FAQ Section</h2>
+      <div class="faq">
+        <button>What is JavaScript?</button>
+        <div class="faq-content">
+          <p>JavaScript is a programming language that makes web pages interactive.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <button>What is the DOM?</button>
+        <div class="faq-content">
+          <p>The Document Object Model (DOM) is a tree structure of your web page.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Part 3: Form Validation ====== -->
+    <section>
+      <h2>Signup Form</h2>
+      <form id="signupForm">
+        <div>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name">
+          <p class="error" id="nameError"></p>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="text" id="email" placeholder="Enter your email">
+          <p class="error" id="emailError"></p>
+        </div>
+
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter password">
+          <p class="error" id="passwordError"></p>
+        </div>
+
+        <button type="submit">Sign Up</button>
+        <p class="success" id="formSuccess"></p>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
