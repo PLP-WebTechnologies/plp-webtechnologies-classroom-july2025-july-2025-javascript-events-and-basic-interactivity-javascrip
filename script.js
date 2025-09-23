@@ -2,7 +2,7 @@
 const animateBtn = document.getElementById("animateBtn");
 const box = document.getElementById("box");
 
-// Function to toggle animation (demonstrates function & scope)
+//  Function to toggle animation (demonstrates function & scope)
 function toggleBoxAnimation(element) {
   element.classList.toggle("animate");
 }
