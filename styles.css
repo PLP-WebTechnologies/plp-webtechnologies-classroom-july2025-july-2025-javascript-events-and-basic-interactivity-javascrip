@@ -1,0 +1,132 @@
+/* Basic Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2 {
+    color: #222;
+}
+
+button {
+    cursor: pointer;
+    padding: 8px 15px;
+    margin: 5px 0;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+body.dark-mode button {
+    background-color: #1a73e8;
+}
+
+body.dark-mode button:hover {
+    background-color: #185abc;
+}
+
+/* FAQ Section */
+.faq-item {
+    margin-bottom: 10px;
+}
+
+.faq-question {
+    width: 100%;
+    text-align: left;
+    background-color: #eee;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.faq-question.active {
+    background-color: #007BFF;
+    color: white;
+}
+
+.faq-answer {
+    padding: 10px;
+    border-left: 3px solid #007BFF;
+    background-color: #f4f4f4;
+    display: none;
+    border-radius: 0 3px 3px 3px;
+}
+
+.faq-answer.visible {
+    display: block;
+}
+
+/* Form Styles */
+form {
+    max-width: 400px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 0 5px #ccc;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+.error-message {
+    color: #d8000c;
+    font-size: 0.95rem;
+    height: 1.2em;
+    margin-top: 2px;
+}
+
+.success-message {
+    color: #4F8A10;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
