@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Interactive Web Page Assignment</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Our Interactive Web Page</h1>
+        <button id="modeToggle">Toggle Light/Dark Mode</button>
+    </header>
+
+    <section id="counterSection">
+        <h2>Simple Counter</h2>
+        <p>Current Count: <span id="count">0</span></p>
+        <button id="incrementBtn">Increment</button>
+        <button id="decrementBtn">Decrement</button>
+    </section>
+
+    <section id="faqSection">
+        <h2>FAQs</h2>
+        <div class="faq-item">
+            <button class="faq-question">What is this page about?</button>
+            <div class="faq-answer">This page demonstrates JavaScript interactive features and form validation.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">How does the counter work?</button>
+            <div class="faq-answer">You can increment or decrement the number by clicking the respective buttons.</div>
+        </div>
+    </section>
+
+    <section id="formSection">
+        <h2>Sign Up Form</h2>
+        <form id="signupForm" novalidate>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" />
+            <small class="error-message" id="nameError"></small>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" />
+            <small class="error-message" id="emailError"></small>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" />
+            <small class="error-message" id="passwordError"></small>
+
+            <label for="confirmPassword">Confirm Password:</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" />
+            <small class="error-message" id="confirmPasswordError"></small>
+
+            <button type="submit">Submit</button>
+            <p id="formSuccess" class="success-message"></p>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
