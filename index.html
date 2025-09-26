@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Interactive Web Page</h1>
+
+  <!-- Counter -->
+  <section>
+    <button id="decrease">-</button>
+    <span id="count">0</span>
+    <button id="increase">+</button>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <h2>FAQ (Collapsible)</h2>
+    <button class="faq-btn">What is this page?</button>
+    <div class="faq-content">A simple interactive demo using vanilla JS.</div>
+
+    <button class="faq-btn">How does validation work?</button>
+    <div class="faq-content">The form uses JavaScript to check inputs before submitting.</div>
+  </section>
+
+  <!-- Form -->
+  <section>
+    <h2>Contact / Signup Form</h2>
+    <form id="myForm">
+      <label>Name: <input type="text" id="name"></label><br>
+      <label>Email: <input type="text" id="email"></label><br>
+      <label>Password: <input type="password" id="password"></label><br>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
