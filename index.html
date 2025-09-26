@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive JavaScript Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>JavaScript Interactive Elements</h1>
+    <button id="themeToggle">Toggle Light/Dark Mode</button>
+  </header>
+
+  <section>
+    <h2>🎮 Counter Game</h2>
+    <button id="counterBtn">Click Me!</button>
+    <p>Count: <span id="counterDisplay">0</span></p>
+  </section>
+
+  <section>
+    <h2>📋 FAQ Section</h2>
+    <div class="faq">
+      <h3 class="faq-question">What is JavaScript?</h3>
+      <p class="faq-answer">JavaScript is a programming language used to make web pages interactive.</p>
+    </div>
+    <div class="faq">
+      <h3 class="faq-question">What is DOM?</h3>
+      <p class="faq-answer">DOM stands for Document Object Model, representing the page structure.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>✅ Form Validation</h2>
+    <form id="myForm">
+      <label>Name: <input type="text" id="nameInput" /></label><br />
+      <label>Email: <input type="text" id="emailInput" /></label><br />
+      <label>Password: <input type="password" id="passwordInput" /></label><br />
+      <button type="submit">Submit</button>
+    </form>
+    <div id="formFeedback"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

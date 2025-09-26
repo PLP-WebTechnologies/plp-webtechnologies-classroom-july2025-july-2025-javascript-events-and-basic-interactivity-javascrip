@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+  .dark-mode {
+    background-color: #222;
+    color: #eee;
+  }
+  
+  button {
+    margin: 10px 0;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  .faq-answer {
+    display: none;
+    margin-left: 20px;
+  }
+  
+  .faq-answer.visible {
+    display: block;
+  }
+  
+  #formFeedback p {
+    margin: 5px 0;
+  }
