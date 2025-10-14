@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Web Page with JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🌟 Interactive Web Page</h1>
+
+  <!-- Part 1: Event Handling -->
+  <section>
+    <h2>🎯 Event Handling </h2>
+    <button id="greetBtn">Click Me</button>
+    <p id="greetMessage"></p>
+  </section>
+
+  <!-- Part 2: Interactive Elements -->
+  <section>
+    <h2>🎮 Interactive Elements</h2>
+    <button id="toggleMode">Toggle Dark Mode</button>
+
+    <div id="counterSection">
+      <h3>Counter Game</h3>
+      <p>Count: <span id="count">0</span></p>
+      <button id="increment">+</button>
+      <button id="decrement">-</button>
+      <button id="reset">Reset</button>
+    </div>
+  </section>
+
+  <!-- Part 3: Form Validation -->
+  <section>
+    <h2>📋 Form Validation</h2>
+    <form id="userForm">
+      <label>Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+      <span class="error" id="nameError"></span><br /><br />
+
+      <label>Email:</label>
+      <input type="text" id="email" placeholder="Enter your email" />
+      <span class="error" id="emailError"></span><br /><br />
+
+      <label>Password:</label>
+      <input type="password" id="password" placeholder="Enter your password" />
+      <span class="error" id="passwordError"></span><br /><br />
+
+      <button type="submit">Submit</button>
+      <p id="formSuccess"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
